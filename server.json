@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.karmaposting/karma-posting",
+  "title": "KARMA Posting",
+  "description": "Read your brand's social media posts and save new drafts in KARMA Posting for the owner to approve.",
+  "version": "1.0.0",
+  "websiteUrl": "https://karmaposting.com",
+  "icons": [{ "src": "https://karmaposting.com/icon.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://app.karmaposting.com/api/mcp" }]
+}
