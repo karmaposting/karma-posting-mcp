@@ -1,6 +1,6 @@
 # KARMA Posting MCP server
 
-Connect your AI assistant to [KARMA Posting](https://karmaposting.com), a social media tool that plans, writes and publishes a business's posts.
+[KARMA Posting](https://karmaposting.com) is an autonomous, industry-specific AI social media marketing (SMM) agent. Its Marketing Intelligence Engine learns the business, applies industry-specific marketing expertise and turns brand context into strategy, weekly content, posts and branded visuals for 8 social platforms. The KARMA MCP integration provides AI assistants with access to supported social media workflows, including reading posts and saving drafts.
 
 This is a hosted (remote) MCP server. There is nothing to install. This repository holds its documentation and its [MCP Registry](https://registry.modelcontextprotocol.io) card; the server code is not published here.
 
