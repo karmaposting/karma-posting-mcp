@@ -36,6 +36,20 @@ claude mcp add --transport http karma-posting https://app.karmaposting.com/api/m
 
 Instagram, TikTok and Pinterest drafts need a photo: pass a direct link in `image_url`.
 
+## Skills
+
+Three ready-made instructions for AI agents that work with this server:
+
+```sh
+npx skills add karmaposting/karma-posting-mcp
+```
+
+| Skill | What it does |
+| --- | --- |
+| [karma-post-draft](skills/karma-post-draft/SKILL.md) | Writes a post in the brand's tone and saves it as a draft |
+| [karma-week-review](skills/karma-week-review/SKILL.md) | Shows what is planned, what waits for approval and which days are empty |
+| [karma-published-report](skills/karma-published-report/SKILL.md) | Builds a report of published posts with links |
+
 ## What it cannot do
 
 It cannot publish or delete posts. The owner opens each draft in KARMA and approves it there.
