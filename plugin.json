@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "karma-posting",
+  "displayName": "KARMA Posting",
+  "version": "1.0.0",
+  "description": "Industry-Specific Autonomous AI Social Media Marketing Agent. Read your planned and published posts and save new drafts for approval.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What posts are planned for this week in KARMA, and what needs my approval?",
+    "Write a LinkedIn post about our Friday opening hours and save it to KARMA as a draft.",
+    "Make a report of the posts we published with KARMA last month, with links."
+  ],
+  "author": {
+    "name": "KARMA Posting (Amazonia Sp. z o.o.)",
+    "email": "contact@karmaposting.com",
+    "url": "https://karmaposting.com"
+  },
+  "homepage": "https://karmaposting.com",
+  "repository": "https://github.com/karmaposting/karma-posting-mcp",
+  "license": "MIT-0",
+  "keywords": [
+    "social-media",
+    "social-media-marketing",
+    "marketing",
+    "content",
+    "scheduling",
+    "mcp",
+    "skills"
+  ]
+}

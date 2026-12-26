@@ -25,6 +25,12 @@ Claude Code:
 claude mcp add --transport http karma-posting https://app.karmaposting.com/api/mcp
 ```
 
+Google Antigravity (the server and the skills together, as a plugin):
+
+```sh
+agy plugin install https://github.com/karmaposting/karma-posting-mcp
+```
+
 ## Tools
 
 | Tool | What it does | Changes data |

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "karma-posting": {
+      "serverUrl": "https://app.karmaposting.com/api/mcp"
+    }
+  }
+}
